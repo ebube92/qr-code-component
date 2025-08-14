@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: hsl(212, 45%, 89%);
+  --color-heading: hsl(216, 15%, 48%);
+  --color-text: hsl(218, 44%, 22%);
+}
